@@ -24,7 +24,7 @@
     "gulp-rename": "^2.1.0",
     "gulp-sass": "^6.0.1",
     "gulp-sourcemaps": "^3.0.0",
-    "markuplint": "^5.4.0",
+    "markuplint": "^5.7.0",
     "prettier": "^3.9.10",
     "pug": "^3.0.4",
     "sass": "^1.107.1",
